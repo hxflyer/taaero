@@ -11,6 +11,7 @@ const CONFIG = {
 const NAV = [
   ["index.html", "Home"],
   ["car.html", "The Car"],
+  ["gallery.html", "Gallery"],
   ["game.html", "Race"],
   ["team.html", "The Team"],
   ["journey.html", "Journey"],

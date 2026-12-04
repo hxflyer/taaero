@@ -1,0 +1,336 @@
+.livery-page {
+  background: #0c151e;
+  color: var(--on-dark);
+}
+
+.livery-page main .wrap {
+  max-width: 1240px;
+}
+
+.livery-hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(2rem, 6vw, 5.2rem);
+  background: linear-gradient(121deg, #121f2a 0%, #172a38 49%, #0c1720 100%);
+  border-bottom: 1px solid #263946;
+}
+
+.livery-hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: repeating-linear-gradient(131deg, transparent 0 114px, #a3c5d90e 114px 115px);
+  mask-image: linear-gradient(90deg, #000, transparent 78%);
+  pointer-events: none;
+}
+
+.livery-hero__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.76fr) minmax(0, 1.42fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 4.2rem);
+}
+
+.livery-intro {
+  min-width: 0;
+  container-type: inline-size;
+  display: grid;
+  justify-items: start;
+  gap: 1.25rem;
+}
+
+.livery-kicker {
+  color: var(--yellow);
+  font: 500 0.78rem/1.4 var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.livery-intro h1 {
+  font-size: clamp(2.65rem, 22.3cqi, 6.5rem);
+  line-height: 0.83;
+}
+
+.livery-intro h1 span {
+  display: block;
+  color: var(--yellow);
+  margin-top: 0.15em;
+}
+
+.livery-intro p:not(.livery-kicker) {
+  color: var(--on-dark-muted);
+  max-width: 29ch;
+  font-size: clamp(1rem, 1.7vw, 1.2rem);
+}
+
+.livery-intro .btn {
+  margin-left: 4px;
+}
+
+.livery-feature {
+  min-width: 0;
+  display: grid;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid #526a77;
+  border-bottom: 3px solid var(--yellow);
+  border-radius: 8px;
+  color: var(--on-dark);
+  text-decoration: none;
+  box-shadow: 0 26px 60px #060e1670;
+  background: #182630;
+}
+
+.livery-feature img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1720 / 1050;
+}
+
+.livery-feature__caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem clamp(0.85rem, 2.3vw, 1.5rem);
+  background: #111e29;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--yellow);
+}
+
+.livery-feature__caption b {
+  font: italic 800 1.35rem / 1 var(--display);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--on-dark);
+}
+
+.livery-feature:hover {
+  border-color: var(--yellow);
+}
+
+.livery-lineup {
+  padding-block: clamp(2.7rem, 7vw, 5.4rem);
+  scroll-margin-top: 68px;
+}
+
+.livery-lineup__heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.livery-lineup__heading p,
+.livery-description {
+  color: var(--on-dark-muted);
+  font-size: 0.95rem;
+}
+
+.livery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.livery-card {
+  display: grid;
+  min-width: 0;
+}
+
+.livery-card a {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+  border: 1px solid #2e414f;
+  border-bottom: 3px solid var(--livery-accent);
+  border-radius: 8px;
+  color: var(--on-dark);
+  background: #14222d;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.livery-card a:hover,
+.livery-card a:focus-visible {
+  border-color: var(--livery-accent);
+  background: #1b2c39;
+}
+
+.livery-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 800 / 488;
+  background: #182630;
+}
+
+.livery-card__text {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 0.9rem;
+  padding: 1rem clamp(0.95rem, 2vw, 1.35rem) 1.1rem;
+}
+
+.livery-card__text p {
+  margin-top: 0.35rem;
+  color: var(--on-dark-muted);
+  font-size: 0.89rem;
+  line-height: 1.5;
+}
+
+.livery-card__arrow {
+  color: var(--livery-accent);
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.livery-dialog {
+  width: min(970px, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 0;
+  border: 1px solid #49606f;
+  border-top: 3px solid var(--livery-accent, var(--yellow));
+  border-radius: 8px;
+  color: var(--on-dark);
+  background: #111e29;
+  box-shadow: 0 22px 90px #02060baf;
+}
+
+.livery-dialog::backdrop {
+  background: #060d16e8;
+}
+
+body:has(.livery-dialog[open]) {
+  overflow: hidden;
+}
+
+.livery-dialog__inner {
+  display: grid;
+  gap: 0.9rem;
+  padding: clamp(0.8rem, 2vw, 1.25rem);
+}
+
+.livery-dialog__header,
+.livery-toolbar,
+.livery-angles,
+.livery-navigation {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.livery-dialog__header,
+.livery-toolbar {
+  justify-content: space-between;
+  gap: 0.7rem;
+}
+
+.livery-dialog__header h2 {
+  margin-top: 0.25rem;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+}
+
+.livery-stage {
+  min-width: 0;
+  height: clamp(180px, 57vh, 555px);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #2b414f;
+  border-radius: 5px;
+  background: #0b141c;
+}
+
+.livery-stage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.livery-control {
+  min-height: 40px;
+  padding: 0.5rem 0.7rem;
+  border: 1px solid #425864;
+  border-radius: 4px;
+  background: #182934;
+  color: var(--on-dark);
+  cursor: pointer;
+  font: 700 0.88rem / 1.2 var(--body);
+  white-space: nowrap;
+}
+
+.livery-control:hover {
+  border-color: #849faf;
+}
+
+.livery-control[aria-pressed="true"] {
+  background: var(--livery-accent, var(--yellow));
+  border-color: var(--livery-accent, var(--yellow));
+  color: #071117;
+}
+
+.livery-dialog__close {
+  align-self: start;
+}
+
+@media (max-width: 740px) {
+  .livery-hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .livery-intro h1 {
+    font-size: clamp(3.5rem, 8vw, 4.75rem);
+  }
+
+  .livery-intro h1 span {
+    display: inline;
+  }
+
+  .livery-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .livery-stage {
+    height: auto;
+    aspect-ratio: 1720 / 1050;
+  }
+
+  .livery-page .bar {
+    position: relative;
+  }
+}
+
+@media (max-width: 565px) {
+  .livery-intro h1 span {
+    display: block;
+  }
+
+  .livery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .livery-dialog {
+    width: calc(100% - 1rem);
+    max-height: calc(100dvh - 1rem);
+  }
+
+  .livery-control {
+    padding-inline: 0.55rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .livery-card a {
+    transition: none;
+  }
+}
