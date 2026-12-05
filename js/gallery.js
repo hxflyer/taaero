@@ -12,8 +12,9 @@
   const description = dialog.querySelector("#livery-description");
   const close = dialog.querySelector("[data-close]");
   const angles = {
-    hero: { alt: "front three-quarter view", width: 1720, height: 1050 },
-    rear: { alt: "rear three-quarter view", width: 1720, height: 1050 },
+    hero: { alt: "low front three-quarter view", width: 1720, height: 1050 },
+    rear: { alt: "low rear three-quarter view", width: 1720, height: 1050 },
+    high: { alt: "high front three-quarter view", width: 1720, height: 1050 },
     top: { alt: "overhead view", width: 1560, height: 590 },
     side: { alt: "side profile", width: 1560, height: 510 },
   };
@@ -34,7 +35,7 @@
     shot.width = view.width;
     shot.height = view.height;
     shot.alt = name + " livery, " + view.alt;
-    shot.src = "images/liveries/" + card.dataset.livery + "-" + angle + ".webp";
+    shot.src = "images/liveries/race/" + card.dataset.livery + "-" + angle + ".webp";
     stage.dataset.angle = angle;
 
     for (const button of angleButtons) {
@@ -52,7 +53,7 @@
       if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
       selected = cards.findIndex((card) => card.dataset.livery === link.dataset.livery);
-      angle = "hero";
+      angle = link.dataset.initialAngle || "hero";
       opener = link;
       render();
       dialog.showModal();

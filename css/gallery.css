@@ -219,6 +219,10 @@ body:has(.livery-dialog[open]) {
   padding: clamp(0.8rem, 2vw, 1.25rem);
 }
 
+.livery-angles {
+  flex-wrap: wrap;
+}
+
 .livery-dialog__header,
 .livery-toolbar,
 .livery-angles,
