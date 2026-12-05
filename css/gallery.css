@@ -1,4 +1,5 @@
 .livery-page {
+  --livery-accent: #f5c73c;
   background: #0c151e;
   color: var(--on-dark);
 }

@@ -28,7 +28,6 @@
     const note = card.querySelector("p").textContent;
     const view = angles[angle];
 
-    dialog.style.setProperty("--livery-accent", card.parentElement.style.getPropertyValue("--livery-accent"));
     count.textContent = String(selected + 1).padStart(2, "0") + " / " + cards.length;
     title.textContent = name;
     description.textContent = note;
